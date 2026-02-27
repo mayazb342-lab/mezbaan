@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mezban - Premium Hotels & Tourism in Islamabad</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Area -->
+    <nav class="navbar glass">
+        <div class="logo">
+            <i class="fas fa-gem" style="margin-right: 8px;"></i>
+            Mezban <span class="urdu-title" style="margin-left: 10px;">میزبان</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#hotels">Hotels</a></li>
+            <li><a href="#tourism">Tourist Spots</a></li>
+            <li><a href="#nightstay">Night Stay</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content glass-panel">
+            <h1>Experience the Beauty of Twin Cities</h1>
+            <p>Premium hotel bookings and expert tourism assistance for Rawalpindi & Islamabad.</p>
+            <div class="search-bar">
+                <input type="text" placeholder="Where do you want to go?">
+                <select>
+                    <option>Select Type</option>
+                    <option>Hotel</option>
+                    <option>Tourist Guide</option>
+                </select>
+                <button class="btn-primary">Explore</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Premium Hotels Section -->
+    <section id="hotels" class="section glass-section">
+        <div class="section-header">
+            <h2>Premium Hotels</h2>
+            <p>Discover luxurious and comfortable stays in the heart of the capital city with our hand-picked selections.</p>
+        </div>
+        <div class="grid-container" id="hotels-container">
+            <!-- Dynamically populated by JS -->
+        </div>
+    </section>
+
+    <!-- Tourist Spots Section -->
+    <section id="tourism" class="section section-dark">
+        <div class="section-header">
+            <h2>Tourist Guidance & Routes</h2>
+            <p>Explore breathtaking spots with our tailored route plans, transport assistance and insider travel tips.</p>
+        </div>
+        <div class="grid-container" id="spots-container">
+            <!-- Dynamically populated by JS -->
+        </div>
+    </section>
+
+    <!-- Night Stay & Facilities Section -->
+    <section id="nightstay" class="section glass-section">
+        <div class="section-header">
+            <h2>Night Stay & Facilities</h2>
+            <p>What to expect when you spend the night with Mezban. We ensure a secure and comfortable experience.</p>
+        </div>
+        <div class="facilities-container" id="facilities-container">
+            <!-- Dynamically populated by JS -->
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <div class="footer-logo">Mezban <span style="font-family: 'Noto Nastaliq Urdu', serif; color: white;">میزبان</span></div>
+            <p style="color: #cbd5e1; max-width: 400px; line-height: 1.6;">Your ultimate luxury tourism partner in Islamabad & Rawalpindi. Dedicated to providing an unforgettable travel experience.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mezban Tourist Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
